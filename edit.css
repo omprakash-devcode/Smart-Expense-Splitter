@@ -1,0 +1,239 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        rgba(244, 246, 251, 0.65),
+        rgba(244, 246, 251, 0.65)
+    ),
+    url("newphoto.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #182848;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    color: #182848;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #3155a4;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #203d7e;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.input-row input {
+    flex: 1;
+}
+
+.input-row button {
+    margin-top: -7px;
+    white-space: nowrap;
+}
+
+#memberList {
+    list-style: none;
+}
+
+#memberList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #f1f4fa;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    padding: 6px 10px;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.summary-card h3 {
+    color: #555;
+    font-size: 15px;
+}
+
+.summary-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #3155a4;
+    margin-top: 8px;
+}
+
+#participants label {
+    display: block;
+    padding: 5px 0;
+}
+
+#participants input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.custom-share-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.custom-share-row span {
+    flex: 1;
+}
+
+.custom-share-row input {
+    max-width: 150px;
+}
+
+.info {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.balance-item,
+.settlement-item,
+.expense-item {
+    background: #f1f4fa;
+    padding: 14px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.positive {
+    color: #16834a;
+    font-weight: bold;
+}
+
+.negative {
+    color: #d13b3b;
+    font-weight: bold;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.expense-item small {
+    display: block;
+    color: #666;
+}
+
+.empty-message {
+    color: #777;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+@media (max-width: 650px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .input-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .input-row button {
+        margin-top: 0;
+    }
+
+    .expense-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

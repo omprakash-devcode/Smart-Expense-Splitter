@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Splitter</title>
+    <link rel="stylesheet" href="edit.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Expense Splitter</h1>
+        <p>Manage group expenses and settle balances easily.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Group Details</h2>
+            <input type="text" id="groupName" placeholder="Enter group name">
+
+            <div class="input-row">
+                <input type="text" id="memberName" placeholder="Enter member name">
+                <button id="addMemberBtn">Add Member</button>
+            </div>
+
+            <h3>Group Members</h3>
+            <ul id="memberList"></ul>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpenses">₹0.00</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Members</h3>
+                <p id="totalMembers">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Transactions</h3>
+                <p id="totalTransactions">0</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Add New Expense</h2>
+
+            <input type="text" id="expenseTitle" placeholder="Expense title">
+            <input type="number" id="expenseAmount" placeholder="Amount (₹)" min="0.01" step="0.01">
+
+            <label for="paidBy">Paid By</label>
+            <select id="paidBy">
+                <option value="">Select member</option>
+            </select>
+
+            <h3>Split Between</h3>
+            <div id="participants"></div>
+
+            <label for="splitType">Split Type</label>
+            <select id="splitType">
+                <option value="equal">Equal Split</option>
+                <option value="custom">Custom Split</option>
+            </select>
+
+            <div id="customShares"></div>
+
+            <button id="addExpenseBtn">Add Expense</button>
+        </section>
+
+        <section class="card">
+            <h2>Balances</h2>
+            <p class="info">Positive balance means a member should receive money. Negative balance means they owe money.</p>
+            <div id="balanceList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Suggested Settlements</h2>
+            <div id="settlementList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Expense History</h2>
+            <div id="expenseHistory"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Smart Expense Splitter | Built using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="write.js"></script>
+</body>
+</html>
